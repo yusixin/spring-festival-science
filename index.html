@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>春节里的科学 · 弘扬中国传统文化</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">科普中国 · 春节</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html" class="active">首页</a>
+        <a href="customs.html">年俗里的科学</a>
+        <a href="encyclopedia.html">传统美食</a>
+        <a href="myths.html">谣言粉碎机</a>
+        <a href="quiz.html">互动问答</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>春节里的科学</h1>
+      <p class="subtitle">用科学读懂年味，用知识传承文化</p>
+      <a class="btn" href="#stats">开始探索</a>
+    </div>
+  </section>
+
+  <!-- 数据概览 -->
+  <section class="stats" id="stats">
+    <div class="container stats-grid">
+      <div class="stat-card"><span class="num" data-target="2000">0</span><p>年春节历史</p></div>
+      <div class="stat-card"><span class="num" data-target="30">0</span><p>项年俗科学解读</p></div>
+      <div class="stat-card"><span class="num" data-target="12">0</span><p>个常见谣言辟谣</p></div>
+      <div class="stat-card"><span class="num" data-target="100">0</span><p>% 传统文化传承</p></div>
+    </div>
+  </section>
+
+  <!-- 站点导览卡片 -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">探索春节</h2>
+      <div class="card-grid">
+        <a class="card" href="customs.html">
+          <h3>年俗里的科学</h3>
+          <p>贴春联、守岁、年夜饭背后的科学原理与安全建议。</p>
+        </a>
+        <a class="card" href="encyclopedia.html">
+          <h3>传统美食</h3>
+          <p>南北年味餐桌与年味美食文化。</p>
+        </a>
+        <a class="card" href="myths.html">
+          <h3>谣言粉碎机</h3>
+          <p>理性辟谣，以权威科普信息为准。</p>
+        </a>
+        <a class="card" href="quiz.html">
+          <h3>互动问答</h3>
+          <p>测测你的春节科学知识。</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section video-section" id="promo-video">
+    <div class="container">
+      <h2 class="section-title">项目宣传视频</h2>
+      <video controls class="demo-video"">
+        <source src="video/demo.mp4" type="video/mp4">
+        您的浏览器不支持视频播放。
+      </video>
+    </div>
+  </section>
+
+  <!-- 背景音乐控制 -->
+  <section class="section audio-section">
+    <div class="container">
+      <h2 class="section-title">春节背景音乐</h2>
+      <button id="bgmToggle" class="btn" type="button">播放 / 暂停</button>
+    </div>
+  </section>
+
+  <!-- 作品讲解视频：首页最下面，页脚上方 -->
+  <section class="section video-section" id="explain-video">
+    <div class="container">
+      <h2 class="section-title">作品讲解视频</h2>
+      <!-- 把 src 改成你的讲解视频路径，poster 改成封面图路径；没有封面可删掉 poster -->
+      <video controls class="demo-video" ">
+        <source src="video/YU.mp4" type="video/mp4">
+        您的浏览器不支持视频播放。
+      </video>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>版权声明</h4>
+        <p>© 2026 春节里的科学 · 弘扬中国传统文化。内容仅供科普参考，以权威科普信息为准。</p>
+      </div>
+      <div>
+        <h4>制作人员</h4>
+        <p>姓名：余思鑫　学号：243817311826　班级：计算机科学与技术（专升本）18班</p>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>邮箱：2304600499@qq.com　电话：1915****279</p>
+        <p>GitHub：<a href="https://github.com/yourname/spring-festival-science" target="_blank">仓库</a> ·
+          <a href="https://yourname.github.io/spring-festival-science/" target="_blank">Pages</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

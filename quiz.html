@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>互动问答 · 春节里的科学</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">科普中国 · 春节</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">首页</a>
+        <a href="customs.html">年俗里的科学</a>
+        <a href="encyclopedia.html">年俗百科</a>
+        <a href="myths.html">谣言粉碎机</a>
+        <a href="quiz.html" class="active">互动问答</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="page-title">互动问答</h1>
+    <p class="note">共 5 题，提交后显示得分与答案解析。</p>
+
+    <form id="quizForm" class="quiz-form">
+      <div class="quiz-item">
+        <p>1. 集中燃放鞭炮主要会带来什么问题？</p>
+        <label><input type="radio" name="q1" value="A"> A. 提高空气质量</label>
+        <label><input type="radio" name="q1" value="B"> B. 加重空气污染</label>
+        <label><input type="radio" name="q1" value="C"> C. 杀灭细菌</label>
+      </div>
+      <div class="quiz-item">
+        <p>2. 关于慢性病用药，正确的是？</p>
+        <label><input type="radio" name="q2" value="A"> A. 春节必须停药</label>
+        <label><input type="radio" name="q2" value="B"> B. 遵医嘱，不擅自停药</label>
+        <label><input type="radio" name="q2" value="C"> C. 只吃保健品</label>
+      </div>
+      <div class="quiz-item">
+        <p>3. 年夜饭食品安全应做到？</p>
+        <label><input type="radio" name="q3" value="A"> A. 生熟分开、充分加热</label>
+        <label><input type="radio" name="q3" value="B"> B. 剩菜常温放置</label>
+        <label><input type="radio" name="q3" value="C"> C. 只吃肉不吃菜</label>
+      </div>
+      <div class="quiz-item">
+        <p>4. 关于“守岁”，下列哪项更符合科学建议？</p>
+        <label><input type="radio" name="q4" value="A"> A. 通宵不睡最健康</label>
+        <label><input type="radio" name="q4" value="B"> B. 适度守岁，次日注意补觉</label>
+        <label><input type="radio" name="q4" value="C"> C. 守岁能提高免疫力</label>
+      </div>
+      <div class="quiz-item">
+        <p>5. 关于“本命年必须穿红”的说法，正确的是？</p>
+        <label><input type="radio" name="q5" value="A"> A. 有科学依据</label>
+        <label><input type="radio" name="q5" value="B"> B. 穿红能防病</label>
+        <label><input type="radio" name="q5" value="C"> C. 属于民俗寄托，无科学依据</label>
+      </div>
+
+      <button type="submit" class="btn">提交答案</button>
+    </form>
+
+    <div id="quizResult" class="quiz-result"></div>
+
+    <!-- 答案汇总表格：默认隐藏，提交后显示 -->
+    <div id="answerArea" style="display: none;">
+      <h2 class="section-title">题目与答案解析</h2>
+      <table class="data-table">
+        <thead>
+          <tr><th>题号</th><th>正确答案</th><th>解析</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>B</td><td>燃放鞭炮产生颗粒物，加重空气污染。</td></tr>
+          <tr><td>2</td><td>B</td><td>慢性病用药应遵医嘱，不可擅自停药。</td></tr>
+          <tr><td>3</td><td>A</td><td>生熟分开、充分加热，注意食品安全。</td></tr>
+          <tr><td>4</td><td>B</td><td>守岁影响睡眠节律，应适度并注意补觉。</td></tr>
+          <tr><td>5</td><td>C</td><td>穿红是民俗寄托，并无科学依据，理性看待。</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>版权声明</h4><p>© 2026 春节里的科学 · 弘扬中国传统文化。内容仅供科普参考。</p></div>
+      <div><h4>制作人员</h4><p>姓名：余思鑫　学号：243817311826　班级：计算机科学与技术（专升本）18班</p></div>
+      <div><h4>联系方式</h4><p>邮箱：2304600499@qq.com　电话：1915****279</p></div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

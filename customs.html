@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>年俗里的科学 · 春节里的科学</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">科普中国 · 春节</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">首页</a>
+        <a href="customs.html" class="active">年俗里的科学</a>
+        <a href="encyclopedia.html">年俗百科</a>
+        <a href="myths.html">谣言粉碎机</a>
+        <a href="quiz.html">互动问答</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="page-title">年俗里的科学</h1>
+    <p class="note">从科学视角拆解春节习俗，看看年味背后的原理与健康安全提示。</p>
+
+    <!-- 1. 科学原理卡片 -->
+    <h2 class="section-title">习俗背后的科学原理</h2>
+    <div class="card-grid">
+      <div class="card"><h3>贴春联</h3><p>红色带来暖色视觉刺激，对仗文字承载祝福，兼具审美与心理暗示。</p></div>
+      <div class="card"><h3>放鞭炮</h3><p>火药燃烧产生声光；集中燃放会释放颗粒物，建议用电子鞭炮替代。</p></div>
+      <div class="card"><h3>守岁</h3><p>涉及昼夜节律与睡眠科学，适度守岁、次日补觉更健康。</p></div>
+      <div class="card"><h3>年夜饭</h3><p>高油高盐需注意，荤素搭配、生熟分开、充分加热是关键。</p></div>
+      <div class="card"><h3>压岁钱</h3><p>兼具货币与心理激励功能，可借此开展财商教育。</p></div>
+      <div class="card"><h3>拜年</h3><p>面对面社交有助于情感支持与心理健康，出行注意安全。</p></div>
+    </div>
+
+    <!-- 2. 图文科普区 -->
+    <h2 class="section-title">年味里的健康与安全</h2>
+    <div class="gallery">
+      <figure>
+        <img src="images/lantern.jpg" alt="春节灯笼">
+        <figcaption>红灯笼营造喜庆氛围，夜间注意用电安全。</figcaption>
+      </figure>
+      <figure>
+        <img src="images/dumpling.jpg" alt="春节饺子">
+        <figcaption>饺子寓意团圆，馅料注意荤素搭配、充分煮熟。</figcaption>
+      </figure>
+      <figure>
+        <img src="images/couplet.jpg" alt="贴春联">
+        <figcaption>贴春联寄托祝福，选择环保浆糊更方便清理。</figcaption>
+      </figure>
+    </div>
+
+    <!-- 3. 年夜饭营养搭配表 -->
+    <h2 class="section-title">年夜饭怎么吃更科学</h2>
+    <table class="data-table">
+      <thead>
+        <tr><th>饮食环节</th><th>常见问题</th><th>科学建议</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>荤素搭配</td><td>肉类过多、蔬菜偏少</td><td>增加蔬菜菌菇，少油少盐</td></tr>
+        <tr><td>生熟处理</td><td>砧板刀具混用</td><td>生熟分开，食物充分加热</td></tr>
+        <tr><td>剩菜保存</td><td>常温久放</td><td>及时冷藏，食用前彻底加热</td></tr>
+        <tr><td>饮酒</td><td>劝酒、酒驾</td><td>适度饮酒，不酒驾，服药不饮酒</td></tr>
+      </tbody>
+    </table>
+
+    <!-- 4. 环保新年俗对比卡片 -->
+    <h2 class="section-title">新年俗与环保趋势</h2>
+    <div class="card-grid">
+      <div class="card"><h3>电子鞭炮</h3><p>保留热闹氛围，减少烟尘和噪声污染。</p></div>
+      <div class="card"><h3>视频拜年</h3><p>远距离亲友也能互致祝福，减少长途奔波。</p></div>
+      <div class="card"><h3>光盘行动</h3><p>年夜饭按需备餐，减少浪费，践行绿色过节。</p></div>
+      <div class="card"><h3>文明祭扫</h3><p>用鲜花、网络寄语替代焚烧，注意防火。</p></div>
+    </div>
+
+    <!-- 5. 春节安全自查表单 -->
+    <h2 class="section-title">春节安全自查</h2>
+    <form class="myth-form" id="safetyForm">
+      <div>
+        <label for="safetyItem">选择要自查的项目：</label>
+        <select id="safetyItem" name="safetyItem">
+          <option value="fire">用火用电安全</option>
+          <option value="food">食品安全</option>
+          <option value="traffic">出行安全</option>
+          <option value="firework">烟花爆竹安全</option>
+        </select>
+      </div>
+      <div>
+        <label for="safetyNote">补充说明（可选）：</label>
+        <input type="text" id="safetyNote" name="safetyNote" placeholder="例如：厨房燃气已检查">
+      </div>
+      <button type="submit" class="btn">提交自查</button>
+      <p class="form-msg" id="safetyMsg"></p>
+    </form>
+
+    <!-- 6. 相关页面跳转 -->
+    <h2 class="section-title">继续探索</h2>
+    <div class="card-grid">
+      <a class="card" href="encyclopedia.html"><h3>年俗百科</h3><p>按时间顺序看腊月到正月的年俗词条。</p></a>
+      <a class="card" href="myths.html"><h3>谣言粉碎机</h3><p>理性辟谣，以权威科普信息为准。</p></a>
+      <a class="card" href="quiz.html"><h3>互动问答</h3><p>测测你的春节科学知识。</p></a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>版权声明</h4>
+        <p>© 2026 春节里的科学 · 弘扬中国传统文化。内容仅供科普参考，以权威科普信息为准。</p>
+      </div>
+      <div>
+        <h4>制作人员</h4>
+        <p>姓名：余思鑫　学号：243817311826　班级：计算机科学与技术（专升本）18班</p>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>邮箱：2304600499@qq.com　电话：1915****279</p>
+        <p>GitHub：<a href="https://github.com/yourname/spring-festival-science" target="_blank">仓库</a> ·
+          <a href="https://yourname.github.io/spring-festival-science/" target="_blank">Pages</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>谣言粉碎机 · 春节里的科学</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="index.html">科普中国 · 春节</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="打开菜单">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">首页</a>
+        <a href="customs.html">年俗里的科学</a>
+        <a href="encyclopedia.html">年俗百科</a>
+        <a href="myths.html" class="active">谣言粉碎机</a>
+        <a href="quiz.html">互动问答</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="page-title">谣言粉碎机</h1>
+    <p class="note">以下内容以权威科普信息为准，语气理性、不恐吓。</p>
+
+    <!-- 谣言列表：原有 + 用户新增 -->
+    <div class="myth-list" id="mythList">
+      <div class="myth-card">
+        <div class="myth-false"><span>✘</span> 春节不能吃药</div>
+        <div class="myth-true"><span>✔</span> 慢性病用药应遵医嘱，不可擅自停药。</div>
+      </div>
+      <div class="myth-card">
+        <div class="myth-false"><span>✘</span> 鞭炮能杀菌</div>
+        <div class="myth-true"><span>✔</span> 燃放鞭炮产生颗粒物，反而加重空气污染。</div>
+      </div>
+      <div class="myth-card">
+        <div class="myth-false"><span>✘</span> 隔夜菜一定致癌</div>
+        <div class="myth-true"><span>✔</span> 合理冷藏并充分加热，风险可控，不必恐慌。</div>
+      </div>
+      <div class="myth-card">
+        <div class="myth-false"><span>✘</span> 本命年必须穿红</div>
+        <div class="myth-true"><span>✔</span> 穿红是民俗寄托，无科学依据，理性看待。</div>
+      </div>
+    </div>
+
+    <!-- 表单：用户输入说法 + 科学真相 -->
+    <h2 class="section-title">想求证或补充一条说法？</h2>
+    <form class="myth-form" id="mythForm">
+      <div>
+        <label for="claim">说法 / 谣言：</label>
+        <input type="text" id="claim" name="claim" placeholder="例如：春节不能吃药" required>
+      </div>
+      <div>
+        <label for="truth">科学真相：</label>
+        <input type="text" id="truth" name="truth" placeholder="例如：慢性病用药应遵医嘱，不可擅自停药" required>
+      </div>
+      <button type="submit" class="btn">添加到上方列表</button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h4>版权声明</h4><p>© 2026 春节里的科学 · 弘扬中国传统文化。内容仅供科普参考。</p></div>
+      <div><h4>制作人员</h4><p>姓名：余思鑫　学号：243817311826　班级：计算机科学与技术（专升本）18班</p></div>
+      <div><h4>联系方式</h4><p>邮箱：2304600499@qq.com　电话：1915****279</p></div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
