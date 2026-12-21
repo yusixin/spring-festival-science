@@ -1,0 +1,15 @@
+/* 响应式：平板与手机 */
+@media (max-width: 768px) {
+  .nav-wrap { flex-wrap: wrap; height: auto; padding: 10px 0; }
+  .menu-toggle { display: block; }
+  .main-nav {
+    display: none; width: 100%; flex-direction: column; padding-bottom: 10px;
+  }
+  .main-nav.open { display: flex; }
+  .main-nav a { margin: 8px 0; }
+  .hero { padding: 60px 0; }
+  .hero h1 { font-size: 1.8rem; }
+  .stats-grid, .card-grid, .footer-grid { flex-direction: column; }
+  .myth-card { flex-direction: column; }
+  .myth-form input[type="text"] { width: 100%; }
+}
